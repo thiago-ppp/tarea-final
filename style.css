@@ -1,0 +1,110 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1120;
+  --accent: #ffdd57;
+  --muted: #9aa4b2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg), #071022);
+  color: #e6eef6;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* logo */
+.logo {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, #111827, #0b1220);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .5);
+  margin-bottom: 14px;
+}
+
+.logo img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+/* textos */
+h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+/* footer */
+footer {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ========================= */
+/* SECCIÓN DE IMÁGENES GRANDES */
+/* ========================= */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 30px;
+}
+
+/* Imagen principal aún más grande */
+.hero img.main {
+  width: 950px;       /* antes 800px */
+  height: auto;
+  max-width: 95vw;    /* se adapta en pantallas pequeñas */
+  border-radius: 18px;
+  border: 5px solid rgba(255, 255, 255, 0.05);
+  object-fit: cover;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.65);
+}
+
+/* Galería más amplia */
+.gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Miniaturas más grandes */
+.gallery img {
+  width: 320px;       /* antes 260px */
+  height: 220px;      /* antes 180px */
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+}
+
+.gallery img.selected {
+  border-color: var(--accent);
+}

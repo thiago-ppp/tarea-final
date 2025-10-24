@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Champions Nike — Colección</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+     
+        <h1>Champions Nike — Colección destacada</h1>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div class="hero">
+         
+          <div class="meta">
+            <h2 id="modelTitle">Nike Champions — Air Classic</h2>
+            <p>Una selección curada de modelos inspirados en la estética deportiva y urbana. Haz click en las miniaturas para cambiar la imagen o usa las interacciones debajo.</p>
+
+            <div class="controls">
+              <button class="btn" id="likeBtn" onclick="like()">❤️ Me gusta <span id="likes">0</span></button>
+              <button class="ghost" onclick="toggleDetails()">Ver detalles</button>
+              <button class="ghost" onclick="toggleTheme()">Tema</button>
+            </div>
+
+            <div class="gallery" id="thumbs">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=60" alt="modelo1" onclick="swap(this)" class="selected">
+              <img src="Captura de pantalla 2025-10-24 203310.png" alt="modelo2" onclick="swap(this)">
+              <img src="Captura de pantalla 2025-10-24 203028.png" alt="modelo3" onclick="swap(this)">
+            </div>
+
+          </div>
+        </div>
+
+        <div id="details" style="display:none;margin-top:12px;color:var(--muted)">
+          <h3>Detalles</h3>
+          <ul>
+            <li>Material: cuero sintético y malla</li>
+            <li>Suela: caucho con amortiguación</li>
+            <li>Colores disponibles: blanco, negro, rojo</li>
+          </ul>
+        </div>
+
+        
